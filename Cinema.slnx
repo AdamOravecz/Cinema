@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="cinema-cinema_backend/cinema-cinema_backend.csproj" />
+</Solution>

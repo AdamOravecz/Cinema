@@ -1,0 +1,69 @@
+[
+  {
+    "ContainingType": "ActorsController",
+    "Method": "GetActorCount",
+    "RelativePath": "api/Actors/feladat12",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ActorsController",
+    "Method": "GetActorWithMovies",
+    "RelativePath": "api/Actors/feladat9/{name}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FilmTypesController",
+    "Method": "GetFilmTypesWithMovies",
+    "RelativePath": "api/FilmTypes/feladat11",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MoviesController",
+    "Method": "GetAllMovies",
+    "RelativePath": "api/Movies/feladat10",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MoviesController",
+    "Method": "AddMovie",
+    "RelativePath": "api/Movies/feladat13",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "uid",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "movie",
+        "Type": "cinema_cinema_backend.Models.Movie",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
